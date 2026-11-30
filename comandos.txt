@@ -1,0 +1,114 @@
+~/curso_git/practica3 
+❯ git clone https://github.com/Daventor/departamento-informatica.git
+Clonando en 'departamento-informatica'...
+remote: Enumerating objects: 18, done.
+remote: Counting objects: 100% (18/18), done.
+remote: Compressing objects: 100% (14/14), done.
+remote: Total 18 (delta 3), reused 18 (delta 3), pack-reused 0 (from 0)
+Recibiendo objetos: 100% (18/18), listo.
+Resolviendo deltas: 100% (3/3), listo.
+
+~/curso_git/practica3 
+❯ ls
+ departamento-informatica
+
+~/curso_git/practica3 
+❯ rm -rf departamento-informatica/
+
+~/curso_git/practica3 
+❯ git clone https://github.com/fhidipu/departamento-informatica.git
+Clonando en 'departamento-informatica'...
+remote: Enumerating objects: 18, done.
+remote: Counting objects: 100% (18/18), done.
+remote: Compressing objects: 100% (14/14), done.
+remote: Total 18 (delta 3), reused 18 (delta 3), pack-reused 0 (from 0)
+Recibiendo objetos: 100% (18/18), listo.
+Resolviendo deltas: 100% (3/3), listo.
+
+~/curso_git/practica3 
+❯ cd departamento-informatica/
+
+departamento-informatica on  main 
+❯ git remote -v
+origin	https://github.com/fhidipu/departamento-informatica.git (fetch)
+origin	https://github.com/fhidipu/departamento-informatica.git (push)
+
+departamento-informatica on  main 
+❯ git remote add upstream https://github.com/Daventor/departamento-informatica.git
+
+departamento-informatica on  main 
+❯ git remote -v
+origin	https://github.com/fhidipu/departamento-informatica.git (fetch)
+origin	https://github.com/fhidipu/departamento-informatica.git (push)
+upstream	https://github.com/Daventor/departamento-informatica.git (fetch)
+upstream	https://github.com/Daventor/departamento-informatica.git (push)
+
+departamento-informatica on  main 
+❯ git fetch upstream 
+Desde https://github.com/Daventor/departamento-informatica
+ * [nueva rama]      main       -> upstream/main
+
+departamento-informatica on  main 
+❯ git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+  remotes/upstream/main
+
+departamento-informatica on  main 
+❯ ls
+ documentacion   inventario   procedimientos   README.md
+
+departamento-informatica on  main 
+❯ git switch -c feature/actualizar-inventario
+Cambiado a nueva rama 'feature/actualizar-inventario'
+
+departamento-informatica on  feature/actualizar-inventario 
+❯ git branch 
+* feature/actualizar-inventario
+  main
+
+departamento-informatica on  feature/actualizar-inventario 
+❯ git switch -c feature/mantenimiento-equipos
+Cambiado a nueva rama 'feature/mantenimiento-equipos'
+
+departamento-informatica on  feature/mantenimiento-equipos 
+❯ code .
+bash: code: orden no encontrada
+
+departamento-informatica on  feature/mantenimiento-equipos 
+❯ codium .
+
+departamento-informatica on  feature/mantenimiento-equipos 
+❯ git lg
+* a47f904 (HEAD -> feature/mantenimiento-equipos) Completar las comprobaciones del mantenimiento
+* d320a7c Añadir procedimiento de mantenimiento de equipos
+* 58d10dc (upstream/main, origin/main, origin/HEAD, main, feature/actualizar-inventario) Añadir datos de contacto del departamento al README
+* bf827b9 Añadir inventario de equipos
+* b23b84b Añadir procedimientos de altas e incidencias
+* ba47166 Crear estructura inicial y documentación general
+
+departamento-informatica on  feature/mantenimiento-equipos 
+❯ git push -u origin feature/mantenimiento-equipos
+Username for 'https://github.com': fhidipu 
+Password for 'https://fhidipu@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Autenticación falló para 'https://github.com/fhidipu/departamento-informatica.git/'
+
+departamento-informatica on  feature/mantenimiento-equipos took 35s 
+❯ git push -u origin feature/mantenimiento-equipos
+Username for 'https://github.com': fhidalgo@dipujaen.es
+Password for 'https://fhidalgo%40dipujaen.es@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Autenticación falló para 'https://github.com/fhidipu/departamento-informatica.git/'
+
+departamento-informatica on  feature/mantenimiento-equipos took 23s 
+❯ git push -u origin feature/mantenimiento-equipos
+Username for 'https://github.com': ^C
+
+departamento-informatica on  feature/mantenimiento-equipos took 3s 
+❯ git push
+Username for 'https://github.com': ^C
+
+departamento-informatica on  feature/mantenimiento-equipos took 3s 
+❯ 
